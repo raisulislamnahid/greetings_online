@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'logotext' => 'We believe it has the power to do amazing things.',
+    'join_text' => 'Interested in join with us?',
+    'services'  => 'Services',
+    'home_internet'  => 'Home Internet',
+    'corporate'  => 'Corporate',
+    'dedicated'  => 'Dedicated',
+    'shop'  => 'Shop',
+    'solutions'  => 'Solutions',
+    'quick_links'  => 'Quick Links',
+    'aboutus'  => 'About Us',
+    'faq'  => 'Help & FAQ',
+    'contact'  => 'Contact Us',
+    'career'  => 'Career',
+    'blogs'  => 'Latest Blogs',
+    'address_text'  => 'Address:',
+    'address'  => '89/2, West Panthapath, Haque Chamber,Suit # 10-B & C, Dhaka-1215',
+    'hours'  => 'Hours:',
+    'always_open'  => '24/7 We are Open',
+    'install'  => 'Install app',
+    'installtext'  => 'From App Store or Google Play',
+    'support'  => '24/7 Support center',
+];

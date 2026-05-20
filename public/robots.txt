@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin/login
+Sitemap: https://dfninternet.com/sitemap.xml

@@ -1,0 +1,16 @@
+
+@import url('../vendors/bootstrap/css/bootstrap.min.css');
+@import url('../vendors/bootstrap-select/bootstrap-select.min.css');
+@import url('../vendors/animate/animate.min.css');
+@import url('../vendors/fontawesome/css/all.min.css');
+@import url('../vendors/jquery-ui/jquery-ui.css');
+@import url('../vendors/jarallax/jarallax.css');
+@import url('../vendors/jquery-magnific-popup/jquery.magnific-popup.css');
+@import url('../vendors/nouislider/nouislider.min.css');
+@import url('../vendors/nouislider/nouislider.pips.css');
+@import url('../vendors/tiny-slider/tiny-slider.css');
+@import url('../vendors/ienet-icons/style.css');
+@import url('../vendors/slick/slick.css');
+@import url('../vendors/owl-carousel/css/owl.carousel.min.css');
+@import url('../vendors/owl-carousel/css/owl.theme.default.min.css');
+@import url('main.css');

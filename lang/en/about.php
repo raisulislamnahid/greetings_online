@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'breadcrumb_home' => 'Home',
+    'breadcrumb_about' => 'About',
+    'welcome_title' => 'Welcome To ',
+    'about_description_1' => 'We\'re here to provide you with fast, secure, and affordable internet services that keep you connected to what matters most. Whether you\'re at home, at work, or on the go, we’re committed to offering seamless internet experiences that help you thrive in an ever-evolving digital world.',
+    'about_description_2' => 'We started with a simple goal: to offer people an internet experience that’s as fast, reliable, and affordable as possible. Over time, we\'ve grown from a small local provider to a leading ISP, bringing high-quality internet solutions to homes, businesses, and communities.',
+    'about_description_3' => 'Our journey has been shaped by innovation and a strong focus on what matters most — our customers. As technology has evolved, so have we. We continue to adapt and upgrade our services to bring you the best internet connectivity possible, wherever you are.',
+    'cta_message' => 'A Message from our Chairman',
+    'cta_description' => 'Read about our team’s commitment to provide everyone on our global platform with the technology that can help them move ahead.',
+    'mission_title' => 'Our mission & vision',
+    'mission'       => 'Our mission',
+    'mission_description' => 'At Dhaka Fiber Net Ltd., our mission is to revolutionize internet connectivity in Bangladesh by delivering fast, reliable, and affordable fiber-optic broadband solutions. We are committed to empowering individuals, businesses, and communities with cutting-edge technology, seamless connectivity, and exceptional customer service. Through innovation and dedication, we aim to bridge the digital divide, enhance digital experiences, and contribute to the nation’s progress in the digital age.',
+    'vision'       => 'Our vision',
+    'vision_description' => 'To be the leading internet service provider in Bangladesh, fostering a digitally connected nation where every individual and business can thrive. We envision a future where Dhaka Fiber Net Ltd. drives innovation, bridges digital gaps, and sets new standards for excellence in connectivity, enabling a smarter, more inclusive, and technologically empowered society.',
+    'what_we_offer' => 'What We Offer',
+    'offer_desc'    => 'At Dhaka Fiber Net, we provide a variety of internet services designed to meet the needs of every customer:',
+    'home_internet' => 'Home Internet: Experience fast, stable, and unlimited internet at home — perfect for everything from streaming movies to video conferencing.',
+    'business_solutions' => 'Business Solutions: Whether you’re a startup or an established business, we offer reliable internet services tailored to your needs...',
+    'fiber_optic_internet' => 'Fiber Optic Internet: For those who demand the best, our fiber optic service delivers ultra-fast speeds and incredible reliability.',
+    'years' => '17',
+    'years_of_experience' => 'Years of Experience',
+    'clients_in_bangladesh' => 'Clients in Bangladesh',
+    'kilometers_of_fibers' => 'Kilometers of Fibers',
+    'internet_packages' => 'Internet Packages',
+];
